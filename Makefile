@@ -31,4 +31,4 @@ clean:
 
 cleaner: clean
 	$(RMDIR) $(OBJDIR)
-	$(RMDIR) $(LIBDIR)/$(OBJDIR) $(LIBDIR)/lib                                                                            
+	$(RMDIR) $(LIBDIR)/$(OBJDIR) $(LIBDIR)/lib
